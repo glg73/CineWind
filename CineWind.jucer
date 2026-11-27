@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="qHfu30" name="CineWind" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="gianluigiantonelli"
+              version="1.0.0" bundleIdentifier="com.gianluigiantonelli.CineWind"
+              companyWebsite="https://gianluigiantonelli.eu" pluginCharacteristicsValue="pluginIsSynth,pluginWantsMidiIn"
+              pluginManufacturer="Gianluigi Antonelli" pluginAUExportPrefix="CineWindAU"
+              pluginCode="CiWi" pluginManufacturerCode="GLG1" pluginVST3Category="Generator,Instrument">
+  <MAINGROUP id="j9TUY2" name="CineWind">
+    <GROUP id="{C11E90B0-368F-C225-C7EF-7860B9A5B2D5}" name="BinaryData">
+      <FILE id="HpAoZA" name="CineWind_Icon.png" compile="0" resource="1"
+            file="grafica/CineWind_Icon.png"/>
+      <FILE id="p58jh0" name="CineWind_logo.png" compile="0" resource="1"
+            file="grafica/CineWind_logo.png"/>
+      <FILE id="ZZIT7X" name="buy me a cappuccino 2.png" compile="0" resource="1"
+            file="grafica/buy me a cappuccino 2.png"/>
+      <FILE id="sYKg6K" name="buy me a cappuccino.png" compile="0" resource="1"
+            file="grafica/buy me a cappuccino.png"/>
+      <FILE id="LOLXTz" name="Manrope-Variable.ttf" compile="0" resource="1"
+            file="grafica/Manrope-Variable.ttf"/>
+    </GROUP>
+    <GROUP id="{740DB58E-C58B-E580-1C5C-E328197C72CD}" name="Source">
+      <FILE id="nfJwXI" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="axH3cR" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="unCPyD" name="FastNoiseLite.h" compile="0" resource="0" file="Source/FastNoiseLite.h"/>
+      <FILE id="Jc7y3i" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="MP33b1" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="PLUI01" name="PulseUILayout.h" compile="0" resource="0" file="Source/PulseUILayout.h"/>
+      <FILE id="CWSP01" name="SpatialRouting.h" compile="0" resource="0" file="Source/SpatialRouting.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <XCODE_MAC targetFolder="Builds/MacOSX" smallIcon="HpAoZA" bigIcon="HpAoZA"
+               hardenedRuntime="1">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="CineWind" optimisation="3"
+                       codeSigningIdentity="-"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="CineWind" osxArchitecture="default"
+                       codeSigningIdentity="-"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../../../Applications/JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="CineWind" optimisation="1" useRuntimeLibDLL="0"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="CineWind" optimisation="3" useRuntimeLibDLL="0"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_devices" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_formats" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_processors" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_audio_utils" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_core" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_data_structures" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_dsp" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_events" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_graphics" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_gui_basics" path="C:\\JUCE\\modules"/>
+        <MODULEPATH id="juce_gui_extra" path="C:\\JUCE\\modules"/>
+      </MODULEPATHS>
+    </VS2022>
+    <LINUX_MAKE targetFolder="Builds/LinuxMakefile">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="CineWind" optimisation="1"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="CineWind" optimisation="3"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../../../Applications/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../../../Applications/JUCE/modules"/>
+      </MODULEPATHS>
+    </LINUX_MAKE>
+  </EXPORTFORMATS>
+</JUCERPROJECT>

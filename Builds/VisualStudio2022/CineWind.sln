@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CineWind - Standalone Plugin", "CineWind_StandalonePlugin.vcxproj", "{D34A1E3B-3ABC-5BF0-65DC-4367DE0A7468}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8} = {E41AEE85-E083-3623-65C3-42D61E3BA9A8}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CineWind - VST3", "CineWind_VST3.vcxproj", "{1FAA0A9C-00E1-2A65-EB17-4377C5484B12}"
+	ProjectSection(ProjectDependencies) = postProject
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8} = {E41AEE85-E083-3623-65C3-42D61E3BA9A8}
+		{B7A58736-6953-F3B3-4AF2-13FFBA697B2E} = {B7A58736-6953-F3B3-4AF2-13FFBA697B2E}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CineWind - Shared Code", "CineWind_SharedCode.vcxproj", "{E41AEE85-E083-3623-65C3-42D61E3BA9A8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CineWind - VST3 Manifest Helper", "CineWind_VST3ManifestHelper.vcxproj", "{B7A58736-6953-F3B3-4AF2-13FFBA697B2E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FAA0A9C-00E1-2A65-EB17-4377C5484B12}.Debug|x64.ActiveCfg = Debug|x64
+		{1FAA0A9C-00E1-2A65-EB17-4377C5484B12}.Debug|x64.Build.0 = Debug|x64
+		{1FAA0A9C-00E1-2A65-EB17-4377C5484B12}.Release|x64.ActiveCfg = Release|x64
+		{1FAA0A9C-00E1-2A65-EB17-4377C5484B12}.Release|x64.Build.0 = Release|x64
+		{D34A1E3B-3ABC-5BF0-65DC-4367DE0A7468}.Debug|x64.ActiveCfg = Debug|x64
+		{D34A1E3B-3ABC-5BF0-65DC-4367DE0A7468}.Debug|x64.Build.0 = Debug|x64
+		{D34A1E3B-3ABC-5BF0-65DC-4367DE0A7468}.Release|x64.ActiveCfg = Release|x64
+		{D34A1E3B-3ABC-5BF0-65DC-4367DE0A7468}.Release|x64.Build.0 = Release|x64
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8}.Debug|x64.ActiveCfg = Debug|x64
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8}.Debug|x64.Build.0 = Debug|x64
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8}.Release|x64.ActiveCfg = Release|x64
+		{E41AEE85-E083-3623-65C3-42D61E3BA9A8}.Release|x64.Build.0 = Release|x64
+		{B7A58736-6953-F3B3-4AF2-13FFBA697B2E}.Debug|x64.ActiveCfg = Debug|Win32
+		{B7A58736-6953-F3B3-4AF2-13FFBA697B2E}.Debug|x64.Build.0 = Debug|Win32
+		{B7A58736-6953-F3B3-4AF2-13FFBA697B2E}.Release|x64.ActiveCfg = Release|Win32
+		{B7A58736-6953-F3B3-4AF2-13FFBA697B2E}.Release|x64.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

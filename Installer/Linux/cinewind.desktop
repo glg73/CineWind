@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CineWind
+Comment=Three-dimensional wind instrument
+Exec=@CINEWIND_EXECUTABLE@
+Icon=cinewind
+Terminal=false
+Categories=AudioVideo;Audio;Music;

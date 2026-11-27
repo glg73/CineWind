@@ -1,0 +1,3 @@
+# JUCE's generated aggregation sources are part of the build, but not the
+# hand-written CineWind source that contributors normally need to review.
+JuceLibraryCode/** linguist-generated=true

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use CineWind in research or a publication, please cite it as below."
+title: "CineWind"
+version: "1.0.0"
+date-released: 2026-11-25
+license: AGPL-3.0-or-later
+authors:
+  - family-names: Antonelli
+    given-names: Gianluigi
+repository-code: "https://github.com/glg73/CineWind"

@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible CineWind problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use this form for reproducible problems. Do not report security
+        vulnerabilities here; see SECURITY.md instead.
+  - type: input
+    id: version
+    attributes:
+      label: CineWind version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Format
+      options:
+        - Standalone
+        - Audio Unit
+        - VST3
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and host
+      placeholder: "macOS 15.0, Logic Pro 11"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true

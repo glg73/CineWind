@@ -1,0 +1,37 @@
+# Build products and local Xcode intermediates
+Builds/MacOSX/build/
+Builds/**/build/
+Builds/**/DerivedData/
+Builds/VisualStudio2022/x64/
+*.app/
+*.component/
+*.vst3/
+*.aaxplugin/
+*.framework/
+*.dSYM/
+*.xcarchive/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+
+# Finder and editor state
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# Historical snapshots and old debug logs are kept outside code history
+*.zip
+*.tar.gz
+*.dmg
+*.pkg
+Releases/
+CineWind GitHub/
+/CineWind/
+errors log/
+Source mono funzionanti/
+
