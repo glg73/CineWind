@@ -101,6 +101,12 @@ The default app and VST3 folders follow the selected mode; both folders remain
 independently selectable. Per-user VST3 installation uses the standard
 `%LOCALAPPDATA%\Programs\Common\VST3` location.
 
+## Platform compatibility
+
+Currently tested on macOS only. Compatibility with Windows and Linux has not been verified.
+
+Community testing, feedback and contributions are welcome.
+
 ## macOS build
 
 Install JUCE 9.0.1 in `/Applications/JUCE` and Xcode, then build through the
