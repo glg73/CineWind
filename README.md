@@ -1,5 +1,7 @@
 # CineWind
 
+[Official website](https://gianluigiantonelli.eu/cinewind.html) · [Downloads](https://gianluigiantonelli.eu/downloads.html) · [Support the project](https://gianluigiantonelli.eu/buymeacappuccino.html)
+
 **CineWind** is a three-dimensional wind instrument by Gianluigi Antonelli.
 It creates a continuously evolving spatial wind field through three independently
 mixable depth layers: **Near**, **Mid**, and **Far**.
